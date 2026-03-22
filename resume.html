@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abhishek Raj - Resume</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #1a1a1a;
+      background: #fff;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: white;
+      padding: 40px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+      border-bottom: 2px solid #00e5ff;
+      padding-bottom: 20px;
+    }
+
+    header h1 {
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+
+    .contact-info {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      font-size: 13px;
+      flex-wrap: wrap;
+    }
+
+    .contact-info a {
+      color: #00e5ff;
+      text-decoration: none;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+    .section-title {
+      font-size: 16px;
+      font-weight: 700;
+      margin-top: 25px;
+      margin-bottom: 12px;
+      color: #000;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 8px;
+    }
+
+    .entry {
+      margin-bottom: 18px;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 5px;
+    }
+
+    .entry-title {
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .entry-date {
+      font-size: 12px;
+      color: #666;
+      font-style: italic;
+    }
+
+    .entry-subtitle {
+      font-size: 13px;
+      color: #00e5ff;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .entry-desc {
+      font-size: 13px;
+      color: #444;
+      line-height: 1.5;
+      margin-top: 5px;
+    }
+
+    .skill-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      font-size: 13px;
+    }
+
+    .skill-item {
+      padding: 8px;
+      background: #f5f5f5;
+      border-left: 2px solid #00e5ff;
+      border-radius: 2px;
+    }
+
+    .skill-label {
+      font-weight: 700;
+      color: #00e5ff;
+      display: block;
+      margin-bottom: 4px;
+      font-size: 12px;
+      text-transform: uppercase;
+    }
+
+    .skill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 12px;
+    }
+
+    .skill-tag {
+      background: #e8f4f8;
+      color: #00a8cc;
+      padding: 4px 10px;
+      border-radius: 12px;
+      border: 1px solid #00d4ff;
+    }
+
+    .cert-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      font-size: 13px;
+    }
+
+    .cert-item {
+      padding: 10px;
+      background: #f0f9ff;
+      border-left: 2px solid #00e5ff;
+      border-radius: 2px;
+    }
+
+    .cert-name {
+      font-weight: 600;
+    }
+
+    .cert-issuer {
+      color: #00a8cc;
+      font-size: 12px;
+    }
+
+    .summary {
+      font-size: 13px;
+      line-height: 1.6;
+      color: #444;
+      font-style: italic;
+    }
+
+    .stat {
+      margin-bottom: 8px;
+      font-size: 13px;
+    }
+
+    .stat-label {
+      font-weight: 700;
+      color: #00e5ff;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 20px;
+      }
+
+      header h1 {
+        font-size: 24px;
+      }
+
+      .contact-info {
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .entry-header {
+        flex-direction: column;
+      }
+
+      .skill-grid, .cert-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media print {
+      body {
+        padding: 0;
+      }
+
+      .container {
+        box-shadow: none;
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- HEADER -->
+    <header>
+      <h1>Abhishek Raj</h1>
+      <p style="color: #666; font-size: 14px; margin-bottom: 10px;">Graphic Designer & BTech CSE Student | UI/UX | Web Development</p>
+      <div class="contact-info">
+        <span>📧 <a href="mailto:brovicky9117@gmail.com">brovicky9117@gmail.com</a></span>
+        <span>📱 <a href="tel:+919507936354">+91 9507936354</a></span>
+        <span>📍 Guwahati, Assam</span>
+        <span>🔗 <a href="https://www.linkedin.com/in/abhishek-singh-b32130292">LinkedIn</a></span>
+      </div>
+    </header>
+
+    <!-- PROFESSIONAL SUMMARY -->
+    <section>
+      <h3 class="section-title">Professional Summary</h3>
+      <p class="summary">
+        Graphic Designer and BTech CSE student with expertise in visual design, UI/UX, and web development. 
+        Proven track record of award-winning design work and hands-on programming experience. Seeking an internship 
+        in graphic design, UI/UX design, or full-stack web development to leverage creative and technical skills 
+        in a collaborative environment.
+      </p>
+    </section>
+
+    <!-- CORE COMPETENCIES -->
+    <section>
+      <h3 class="section-title">Core Competencies</h3>
+      <div class="skill-grid">
+        <div class="skill-item">
+          <span class="skill-label">Design</span>
+          <div class="skill-list">
+            <span class="skill-tag">Graphic Design</span>
+            <span class="skill-tag">UI/UX Design</span>
+            <span class="skill-tag">Branding</span>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-label">Technical</span>
+          <div class="skill-list">
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">HTML/CSS</span>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-label">Tools &amp; Software</span>
+          <div class="skill-list">
+            <span class="skill-tag">Photoshop</span>
+            <span class="skill-tag">Illustrator</span>
+            <span class="skill-tag">Figma</span>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-label">Specializations</span>
+          <div class="skill-list">
+            <span class="skill-tag">Print Design</span>
+            <span class="skill-tag">Video Editing</span>
+            <span class="skill-tag">Typography</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFESSIONAL EXPERIENCE -->
+    <section>
+      <h3 class="section-title">Professional Experience</h3>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Graphic Designer (Internship)</span>
+          <span class="entry-date">May 2024 — Aug 2024</span>
+        </div>
+        <div class="entry-subtitle">BYYF</div>
+        <p class="entry-desc">
+          Designed visual assets, managed brand communications, and delivered creative solutions for marketing 
+          campaigns and client-facing materials. Collaborated with cross-functional teams to ensure design 
+          consistency and brand alignment. Developed posters, social media graphics, and promotional materials.
+        </p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">🥇 1st Place — Poster Design Competition</span>
+          <span class="entry-date">2024</span>
+        </div>
+        <div class="entry-subtitle">Odyssey · Google Developer Group</div>
+        <p class="entry-desc">
+          Won first place in the poster designing competition at Odyssey hosted by Google Developer Group, 
+          competing against peers across multiple disciplines. Demonstrated strong creative execution and design thinking.
+        </p>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section>
+      <h3 class="section-title">Key Projects</h3>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">IoT Smart Dustbin System</span>
+          <span class="entry-date">2024</span>
+        </div>
+        <div class="entry-subtitle">Assam Downtown University (Faculty Mentorship)</div>
+        <p class="entry-desc">
+          Developed a comprehensive IoT-based smart dustbin system integrating hardware, sensors, and software. 
+          Bridged electronics and full-stack development under mentorship of Dr. TVVLN Rao, Department Dean. 
+          Gained hands-on experience in systems integration and embedded programming.
+        </p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Personal Portfolio Website</span>
+          <span class="entry-date">2025</span>
+        </div>
+        <div class="entry-subtitle">Full-Stack Design &amp; Development</div>
+        <p class="entry-desc">
+          Designed and developed a professional portfolio website combining advanced CSS animations, 
+          custom JavaScript interactions, and modern UI/UX principles. Showcases integration of design 
+          aesthetics with responsive web development.
+        </p>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section>
+      <h3 class="section-title">Education</h3>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Bachelor of Technology — Computer Science &amp; Engineering</span>
+          <span class="entry-date">2023 — 2027</span>
+        </div>
+        <div class="entry-subtitle">Assam Downtown University, Guwahati</div>
+        <p class="stat">
+          <span class="stat-label">CGPA:</span> Currently maintaining strong academic standing
+        </p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Higher Secondary (12th Grade)</span>
+          <span class="entry-date">2023</span>
+        </div>
+        <div class="entry-subtitle">Akshaywat College</div>
+        <p class="stat">
+          <span class="stat-label">Score:</span> 72.00%
+        </p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Secondary (10th Grade)</span>
+          <span class="entry-date">2021</span>
+        </div>
+        <div class="entry-subtitle">St. John's Academy</div>
+        <p class="stat">
+          <span class="stat-label">Score:</span> 76.00%
+        </p>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section>
+      <h3 class="section-title">Certifications &amp; Online Learning</h3>
+      <div class="cert-grid">
+        <div class="cert-item">
+          <div class="cert-name">Programming with JavaScript</div>
+          <div class="cert-issuer">Meta (Facebook)</div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-name">Digital Marketing &amp; E-commerce</div>
+          <div class="cert-issuer">Google</div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-name">Qualitative Research &amp; Design</div>
+          <div class="cert-issuer">Emory University</div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-name">Communication for Engineers</div>
+          <div class="cert-issuer">Politecnico di Milano</div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-name">Ethics, Technology &amp; Engineering</div>
+          <div class="cert-issuer">TU Eindhoven</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+    <section>
+      <h3 class="section-title">Technical Skills</h3>
+      <div class="skill-grid">
+        <div class="skill-item">
+          <span class="skill-label">Programming Languages</span>
+          <div class="skill-list">
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">HTML/CSS</span>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-label">Design Tools</span>
+          <div class="skill-list">
+            <span class="skill-tag">Adobe Photoshop</span>
+            <span class="skill-tag">Adobe Illustrator</span>
+            <span class="skill-tag">Figma</span>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-label">Multimedia</span>
+          <div class="skill-list">
+            <span class="skill-tag">Premiere Pro</span>
+            <span class="skill-tag">Video Editing</span>
+            <span class="skill-tag">Motion Graphics</span>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-label">Development Tools</span>
+          <div class="skill-list">
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">GitHub</span>
+            <span class="skill-tag">Git</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LANGUAGES -->
+    <section>
+      <h3 class="section-title">Languages</h3>
+      <p style="font-size: 13px;">
+        <strong>English</strong> (Professional Proficiency) · 
+        <strong>Hindi</strong> (Native) · 
+        <strong>Assamese</strong> (Conversational)
+      </p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #ddd; text-align: center; font-size: 11px; color: #999;">
+      <p>This resume is a dynamic document. For the most up-to-date information, visit the portfolio at: <a href="#" style="color: #00e5ff; text-decoration: none;">Portfolio Website</a></p>
+    </footer>
+  </div>
+
+  <script>
+    // Optional: Auto-trigger print dialog when opened directly
+    // Uncomment the next line to automatically open print dialog
+    // window.onload = () => window.print();
+  </script>
+</body>
+</html>
